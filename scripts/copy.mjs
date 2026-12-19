@@ -33,9 +33,9 @@ export const STRINGS = {
   // Provenance: GitHub's own contribution-graph caption.
   lastYear: 'in the last year',
 
-  // Provenance: existing README line "UC GPA 3.911".
+  // Provenance: existing README line "UC GPA 3.913".
   ucGpa: 'UC GPA',
-  // Provenance: existing README line "graduating June 2026".
+  // Provenance: existing README line "graduating June 2027".
   graduating: 'GRADUATING',
 };
 

@@ -3,7 +3,7 @@
   <img alt="Arnav Goel" src="assets/header-light.svg">
 </picture>
 
-UCSD Data Science, graduating June 2026 - BS Data Science with a minor in Entrepreneurship & Innovation (UC GPA 3.911, major GPA 3.860).
+UCSD Data Science, graduating June 2027 - BS Data Science with a minor in Entrepreneurship & Innovation (UC GPA 3.913, major GPA 3.860).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/telemetry-dark.svg">
@@ -17,7 +17,7 @@ UCSD Data Science, graduating June 2026 - BS Data Science with a minor in Entrep
 
 **Currently building**
 - Systematic-strategy research at **Triton Quantitative Trading** (UCSD)
-- The full-stack platform for [Gondilal Saraf](https://gondilalsaraf.com) - my family's 110-year-old jewelry business
+- The full-stack platform for [Gondilal Saraf](https://gondilalsaraf.com) - my family's 150-year-old jewelry business (since 1873)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
@@ -36,7 +36,7 @@ UCSD Data Science, graduating June 2026 - BS Data Science with a minor in Entrep
 </picture>
 
 **What's next**<br>
-Considering new-grad applied-scientist, ML-engineer, and SWE roles for summer 2026 onward - especially in health, commerce, or infrastructure. See [arnavgoel.dev/work](https://arnavgoel.dev/work) for specifics.
+Considering new-grad applied-scientist, ML-engineer, and SWE roles for summer 2027 onward - especially in health, commerce, or infrastructure. See [arnavgoel.dev/work](https://arnavgoel.dev/work) for specifics.
 
 **Elsewhere**<br>
 [arnavgoel.dev](https://arnavgoel.dev) · [LinkedIn](https://www.linkedin.com/in/arnav-goel--/) · [ORCID](https://orcid.org/0009-0007-6477-6501)
